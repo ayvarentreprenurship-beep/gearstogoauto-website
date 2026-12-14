@@ -7,121 +7,119 @@
 <title>GearsToGoAuto | Mobile Auto Repair in San Diego</title>
 <meta name="description" content="Mobile auto repair and maintenance at your home or workplace in San Diego. By appointment only. Request a quote by text or email.">
 <link rel="icon" href="gearstogo-logo.png">
-<style>
-*{box-sizing:border-box}
-:root{--ink:#101214;--green:#c4f57c;--paper:#f4f5f1}
-body,h1,h2,h3,p{margin:0}
-body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#000;color:white}
-.wrap{width:min(1120px,88%);margin:auto}
-a{color:inherit;text-underline-offset:4px}
-a:hover{text-decoration:underline}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #408adf;outline-offset:4px}
-header,nav,.actions,footer .wrap,.social{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-header,footer .wrap{justify-content:space-between}
-header{padding:24px 0;border-bottom:1px solid #303030}
-header a,.btn,.social a{text-decoration:none;font-weight:600}
-.brand{font-size:23px;letter-spacing:-1px}
-nav{font-size:15px}
-header nav a:last-child{color:var(--green)}
-.hero{display:grid;grid-template-columns:1.42fr 1fr;align-items:center;padding:clamp(42px,6vw,86px) 0;gap:3%}
-.hero img{width:100%;height:auto;display:block}
-.label{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.5px;color:var(--green)}
-h1,h2,h3{line-height:1.07;letter-spacing:-.055em}
-h1{font-size:clamp(42px,6.3vw,86px);margin:22px 0;font-weight:700}
-h1 span{display:block;color:#c1c5c9}
-.hero p:not(.label){color:#d4d5d6;max-width:445px;font-size:clamp(17px,1.5vw,20px)}
-.actions{margin-top:30px;gap:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:0;border-radius:8px;font:inherit;font-weight:650;cursor:pointer;gap:18px;background:var(--green);color:#101510}
-.btn:hover{filter:brightness(.93);text-decoration:none}
-.light{background:var(--paper);color:var(--ink)}
-h2{font-size:clamp(32px,4vw,48px)}
-.services{padding:52px 0}
-.items{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:32px}
-article{border-top:2px solid var(--ink);padding-top:18px}
-h3{font-size:21px;letter-spacing:-.035em;margin-bottom:10px}
-article p,.quote p{color:#454c50}
-.quote{display:grid;grid-template-columns: .88fr 1.12fr;gap:7%;padding:50px 0 60px;border-top:1px solid #c8cdc7}
-.quote p{margin:16px 0;max-width:400px}
-.contact{display:block;margin:8px 0;font-weight:600;width:fit-content;overflow-wrap:anywhere}
-form{display:grid;gap:15px;grid-template-columns:2fr 1fr}
-label{font-size:14px;font-weight:600;min-width:0}
-input,textarea{display:block;width:100%;margin-top:6px;border:1px solid #abb1ac;border-radius:7px;padding:12px;background:white;line-height:1.4;color:inherit;font-family:inherit;font-size:16px;font-weight:400}
-textarea{resize:vertical;min-height:88px}
-.full{grid-column:1/-1}
-form .actions{margin:0;gap:12px}
-form .btn{background:var(--ink);color:white}
-form .secondary{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-small{color:#50585b;font-size:14px}
-footer .wrap{padding:34px 0}
-.social a{display:inline-flex;gap:7px;padding:10px 0}
-.social a span{color:var(--green)}
-footer h2{font-size:26px}
-@media(max-width:900px){.items{grid-template-columns:1fr 1fr}.quote{grid-template-columns:1fr;gap:24px}.quote p{max-width:none}}
-@media(max-width:680px){
-header{padding:18px 0;gap:12px}.brand{font-size:20px}nav{gap:17px;font-size:14px}
-.hero{display:block;position:relative;padding:44px 0 40px}.hero img{position:absolute;right:0;top:24px;width:65px}
-.label{font-size:11px;max-width:calc(100% - 68px);min-height:34px}
-h1{font-size:clamp(37px,11.8vw,68px);margin:22px 0 16px}
-.actions{gap:13px;font-size:15px}.btn{padding:13px 15px;gap:8px}
-.items{grid-template-columns:1fr;gap:18px;margin-top:22px}
-article{padding-top:14px;border-top:1px solid #b4bab6}h3{margin-bottom:6px}
-.services,.quote{padding:34px 0}
-form{grid-template-columns:1fr}
-footer .wrap{display:block;padding:26px 0}.social{gap:4px 20px;margin-top:8px}
-}
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#08090a;--graphite:#171b1f;--silver:#d7dbde;--paper:#edf0f2;--white:#f8fafb;--muted:#626a71;--line:rgba(8,9,10,.12);--shell:44px;--card:28px;--shadow:0 28px 80px rgba(0,0,0,.24)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;background:var(--ink);color:var(--ink);font-family:"Space Grotesk",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+    main{--x:74%;--y:20%;position:relative;isolation:isolate;min-height:100vh;padding:1px 0 28px;background:radial-gradient(circle at 12% 8%,rgba(122,132,141,.46),transparent 30%),radial-gradient(circle at 86% 32%,rgba(79,87,94,.32),transparent 25%),linear-gradient(145deg,#181c20,#08090a 48%,#111417)}
+    main:before{position:fixed;z-index:0;inset:-12%;background:radial-gradient(circle 520px at var(--x) var(--y),rgba(44,130,255,.42),rgba(140,97,255,.2) 24%,transparent 58%),conic-gradient(from 210deg at var(--x) var(--y),transparent,rgba(50,214,197,.2),rgba(44,130,255,.24),rgba(140,97,255,.24),rgba(236,111,159,.22),rgba(255,180,94,.18),transparent);filter:blur(42px) saturate(125%);opacity:.7;mix-blend-mode:screen;content:"";pointer-events:none}
+    main>*{position:relative;z-index:1}.header{position:sticky;z-index:20;top:16px;display:flex;align-items:center;justify-content:space-between;width:min(calc(100% - 32px),1400px);margin:16px auto 0;padding:9px 10px 9px 14px;border:1px solid rgba(255,255,255,.6);border-radius:999px;background:linear-gradient(105deg,rgba(50,214,197,.1),rgba(44,130,255,.08),rgba(236,111,159,.08)),rgba(229,233,236,.8);box-shadow:0 16px 42px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.8);backdrop-filter:blur(28px)}
+    .brand{display:flex;align-items:center;gap:11px}.brand img{width:42px;height:42px;border-radius:50%;background:#08090a;object-fit:cover}.brand b{display:block;font-family:Syne,sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:-.03em}.brand small{display:block;margin-top:4px;color:#626970;font-size:8px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:24px;font-size:12px;font-weight:700}
+    .button{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;padding:0 22px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:linear-gradient(135deg,#252a2f,#08090a 58%);color:#fff;box-shadow:0 12px 24px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.12);font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;transition:.2s}.button:hover{transform:translateY(-2px);background:linear-gradient(115deg,rgba(50,214,197,.5),rgba(44,130,255,.52),rgba(140,97,255,.45),rgba(236,111,159,.42)),#08090a}.button.small{min-height:42px;padding:0 17px;font-size:9px}
+    .hero{display:grid;grid-template-columns:1.12fr .88fr;gap:16px;width:min(calc(100% - 32px),1400px);margin:22px auto 0}.panel{border:1px solid rgba(255,255,255,.28);border-radius:var(--shell);box-shadow:var(--shadow)}.hero-copy{display:flex;flex-direction:column;justify-content:center;min-height:680px;padding:clamp(44px,7vw,92px);background:radial-gradient(circle at 5% 100%,rgba(50,214,197,.22),transparent 34%),radial-gradient(circle at 84% 84%,rgba(44,130,255,.18),transparent 36%),radial-gradient(circle at 98% 8%,rgba(236,111,159,.16),transparent 28%),linear-gradient(145deg,rgba(248,250,251,.97),rgba(208,213,217,.92))}
+    .eyebrow,.kicker{display:flex;align-items:center;gap:9px;font-size:9px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:#5f676d;box-shadow:0 0 0 5px rgba(95,103,109,.14)}h1,h2{margin:0;font-family:Syne,sans-serif;font-weight:700;letter-spacing:-.065em}.hero h1{margin-top:28px;font-size:clamp(58px,7vw,110px);line-height:.89}.hero h1 em{background:linear-gradient(100deg,#4b5157,#267bd8 25%,#7256bb 48%,#bd617f 68%,#a16b32 84%,#4b5157);background-clip:text;color:transparent;font-style:normal}.lead{max-width:650px;margin:32px 0 0;color:#4d545a;font-size:clamp(16px,1.45vw,21px);line-height:1.58}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:34px}.phone{font-size:13px;font-weight:800}.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}.trust span{padding:8px 11px;border:1px solid rgba(8,9,10,.08);border-radius:999px;background:rgba(255,255,255,.44);color:#5f666c;font-size:8px;font-weight:700;text-transform:uppercase}.trust span:before{content:"✓";margin-right:6px}
+    .console{position:relative;overflow:hidden;min-height:680px;padding:28px;background:radial-gradient(circle at 20% 90%,rgba(50,214,197,.2),transparent 28%),radial-gradient(circle at 78% 18%,rgba(140,97,255,.24),transparent 31%),radial-gradient(circle at 100% 62%,rgba(236,111,159,.15),transparent 28%),radial-gradient(circle at 55% 35%,#30363b,transparent 38%),rgba(8,9,10,.92);color:var(--paper)}.console-top{display:flex;justify-content:space-between;font:8px monospace;letter-spacing:.16em}.status{padding:8px 11px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.08)}.visual{position:relative;display:grid;place-items:center;height:405px}.logo{position:relative;z-index:2;width:150px;height:150px;padding:7px;border:1px solid rgba(255,255,255,.22);border-radius:38px;background:rgba(255,255,255,.08);box-shadow:0 24px 55px rgba(0,0,0,.36),-16px -8px 42px rgba(44,130,255,.16),16px 12px 42px rgba(236,111,159,.13)}.logo img{width:100%;height:100%;border-radius:31px}.orbit{position:absolute;width:310px;height:240px;border:1px solid rgba(216,221,225,.22);border-radius:50%;animation:spin 18s linear infinite}.orbit:after{position:absolute;top:50%;left:-4px;width:8px;height:8px;border-radius:50%;background:#69d5dc;box-shadow:0 0 24px #32d6c5;content:""}.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(255,255,255,.12);border-radius:20px;background:rgba(255,255,255,.045)}.stats div{padding:16px;border-right:1px solid rgba(255,255,255,.1)}.stats div:last-child{border:0}.stats small,.stats strong{display:block}.stats small{margin-bottom:7px;color:#777f86;font-size:7px;text-transform:uppercase}.stats strong{font-size:10px}
+    .ticker,.section,.contact,.footer{width:min(calc(100% - 32px),1400px);margin:16px auto 0}.ticker{padding:17px 24px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:linear-gradient(100deg,rgba(50,214,197,.11),rgba(44,130,255,.13),rgba(140,97,255,.14),rgba(236,111,159,.12));color:#d6dade;font-size:9px;font-weight:800;letter-spacing:.13em;text-align:center;text-transform:uppercase}.ticker span{margin:0 16px}.section{padding:clamp(48px,6vw,86px);background:radial-gradient(circle at 6% 94%,rgba(50,214,197,.18),transparent 28%),radial-gradient(circle at 82% 20%,rgba(140,97,255,.13),transparent 30%),rgba(232,235,237,.95)}.heading{display:grid;grid-template-columns:1.15fr .55fr;gap:45px;align-items:end;margin-bottom:46px}.heading h2,.contact h2{margin-top:16px;font-size:clamp(40px,5vw,74px);line-height:.96}.heading p{margin:0;color:#5c646b;line-height:1.65}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card{display:flex;flex-direction:column;min-height:300px;padding:30px;border:1px solid rgba(8,9,10,.09);border-radius:var(--card);background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(208,213,217,.5));box-shadow:inset 0 1px rgba(255,255,255,.74),0 12px 32px rgba(0,0,0,.07)}.card .num{color:#6b737a;font:10px monospace}.card h3{margin:36px 0 12px;font:700 27px Syne,sans-serif;letter-spacing:-.04em}.card p{margin:0;color:#5a6269;font-size:13px;line-height:1.65}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:22px}.tags span{padding:7px 10px;border:1px solid rgba(8,9,10,.1);border-radius:999px;color:#666e75;font-size:8px;font-weight:700;text-transform:uppercase}
+
+    .contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:16px;padding:clamp(46px,6vw,84px);background:linear-gradient(145deg,#dfe3e6,#bfc5c9)}.contact-copy p{color:#525a61;line-height:1.65}.call-card{display:block;margin-top:30px;padding:22px;border-radius:25px;background:#0b0d0f;color:#fff}.call-card strong{display:block;margin:5px 0;font-size:28px}.form{padding:30px;border-radius:32px;background:rgba(255,255,255,.55)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form label{font-size:10px;font-weight:800;text-transform:uppercase}.form input,.form select,.form textarea{width:100%;margin-top:7px;padding:14px;border:1px solid rgba(8,9,10,.12);border-radius:14px;background:rgba(255,255,255,.7);color:#121518}.full{grid-column:1/-1}.form .button{width:100%;margin-top:14px}.note{display:block;margin-top:10px;color:#656c72;font-size:9px;line-height:1.4}
+    .footer{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:30px;padding:45px;border:1px solid rgba(255,255,255,.16);border-radius:42px;background:rgba(15,18,20,.85);color:#dce0e3}.footer p{max-width:440px;color:#838b91;line-height:1.6}.footer strong,.footer a,.footer span{display:block;margin-bottom:9px}.footer small{color:#737b81}
+    @keyframes spin{to{transform:rotate(360deg)}}@media(max-width:900px){.nav a:not(.button){display:none}.hero,.contact{grid-template-columns:1fr}.hero-copy,.console{min-height:600px}.heading{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.footer{grid-template-columns:1fr 1fr}.footer>div:first-child{grid-column:1/-1}}@media(max-width:580px){.header{width:calc(100% - 20px)}.brand b{font-size:11px}.brand small{font-size:7px}.nav .button{padding:0 13px}.hero,.section,.contact,.ticker,.footer{width:calc(100% - 20px)}.hero h1{font-size:53px}.hero-copy{padding:38px 25px}.console{padding:24px}.section,.contact{padding:42px 22px}.grid,.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.stats{grid-template-columns:1fr}.stats div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}.reviews{grid-template-columns:1fr}.footer{grid-template-columns:1fr}.footer>div:first-child{grid-column:auto}}
+
+    html{scroll-padding-top:100px}
+    .hero-copy,.console{min-height:clamp(475px,45vw,640px)}
+    .hero-copy{padding:clamp(36px,4.4vw,68px)}
+    .hero h1{font-size:clamp(52px,5.65vw,82px);line-height:1}
+    .console{display:flex;flex-direction:column;justify-content:space-between}
+    .console-top{align-items:center;font-size:10px}.visual{height:clamp(290px,27vw,375px)}
+    .stats small{color:#b4b9bf;font-size:9px}.stats strong{font-size:12px}
+    .hero-actions{flex-wrap:wrap;gap:16px}.hero-actions .phone{font-size:14px}
+    .heading{display:block;margin-bottom:28px}.section,.contact{padding:clamp(36px,4.2vw,62px)}
+    .heading h2,.contact h2{font-size:clamp(36px,4vw,58px);margin:0}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .card{min-height:0;padding:26px}.card h3{margin:18px 0 8px;font-size:24px}.card p{font-size:15px;color:#424a50}
+    .contact{gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr)}
+    .contact-copy a{display:block;font-weight:700;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px;margin:10px 0}
+    .contact-copy p{color:#3e4449}
+    .form{min-width:0;display:grid;gap:14px;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+    .form label{min-width:0;font-size:11px}.form input,.form textarea{font:400 16px/1.35 "Space Grotesk",sans-serif}
+    .form .full{grid-column:1/-1}.form .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .form .button{width:auto;flex:1;justify-content:center;margin:0;white-space:nowrap}
+    .form .secondary{background:var(--paper);border:1px solid var(--line);color:var(--ink)}
+    .form small{color:#484f56;font-size:14px;line-height:1.45}
+    .footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding:32px clamp(24px,4.2vw,62px)}
+    .footer h2{font-size:32px}.footer .social{display:flex;flex-wrap:wrap;gap:15px 26px}
+    .footer .social a{padding:9px 0;margin:0;font-weight:600}.footer .social span{display:inline}
+    a:not(.button):hover{text-decoration:underline;text-underline-offset:4px}
+    :focus-visible{outline:3px solid #267bd8;outline-offset:4px}
+    @media(max-width:900px){
+      .contact{grid-template-columns:1fr}.hero-copy,.console{min-height:0}
+      .hero h1{font-size:clamp(42px,9.8vw,74px)}.hero-copy{padding:48px 36px}
+      .visual{height:220px}.orbit{width:200px;height:162px}.logo{height:124px;width:124px}
+      .nav a[href="#socials"]{display:block}.nav{gap:14px}
+    }
+    @media(max-width:580px){
+      .header{top:8px;padding:8px 9px;gap:6px}.brand{gap:6px}.brand img{width:30px;height:30px}.brand b{font-size:10px}
+      .nav{font-size:11px;gap:9px}.nav .button{min-height:39px;font-size:9px;letter-spacing:.01em;padding:0 12px}
+      .hero-copy{padding:38px 22px}.hero h1{font-size:10.4vw;margin-top:22px}.hero-actions{margin-top:22px}.lead{margin-top:20px}
+      .section,.contact{padding:32px 18px}.form,.grid{grid-template-columns:1fr}.form{padding:20px}
+      .stats{grid-template-columns:repeat(3,1fr)}.stats div{padding:11px 6px;text-align:center;border:0}.stats strong{font-size:10px}
+      .console{padding:18px}.console-top{font-size:8px}.card{padding:20px}.footer .social{gap:6px 15px;font-size:14px}
+    }
+    @media(max-width:385px){.header .brand img{display:none}.nav .button{padding:0 8px}.nav{gap:6px}.form .button{padding:0 12px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit{animation:none}}
+  </style>
 </head>
-<body id="top">
-<header class="wrap">
-<a class="brand" href="#top">GearsToGoAuto</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#socials">Socials</a><a href="#request">Request a quote</a></nav>
-</header>
-<main>
-<section class="wrap hero">
-<div>
-<p class="label">San Diego · By appointment only</p>
-<h1>Your driveway.<span>Our garage.</span></h1>
-<p>Mobile auto repair and maintenance at your home or workplace in San Diego.</p>
-<div class="actions"><a class="btn" href="#request">Request a quote <span aria-hidden="true">↓</span></a><a href="sms:+16197805998">Text 619-780-5998</a></div>
-</div>
-<img src="gearstogo-logo.png" alt="" width="1024" height="1024">
-</section>
-<div class="light">
-<section class="wrap services" id="services">
-<h2>Services</h2>
-<div class="items">
-<article><h3>Maintenance</h3><p>Oil and filter changes, fluid checks and vehicle inspections.</p></article>
-<article><h3>Brake repair</h3><p>Brake inspections and repairs for squealing, grinding or vibration.</p></article>
-<article><h3>Diagnostics</h3><p>Help with warning lights, starting problems, cooling and A/C issues.</p></article>
-<article><h3>Battery &amp; roadside</h3><p>Battery testing and replacement, jump starts and alternator checks.</p></article>
-</div>
-</section>
-<section class="wrap quote" id="request">
-<div>
+<body>
+<main id="top">
+  <header class="header">
+    <a class="brand" href="#top"><img src="gearstogo-logo.png" alt=""><span><b>GearsToGoAuto</b><small>Mobile Auto Care</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#socials">Socials</a><a class="button small" href="#request">Request a quote</a></nav>
+  </header>
+  <section class="hero">
+    <div class="hero-copy panel">
+      <div class="eyebrow"><span class="dot"></span>San Diego · By appointment only</div>
+      <h1>Your driveway.<br><em>Our garage.</em></h1>
+      <p class="lead">Mobile auto repair and maintenance at your home or workplace in San Diego.</p>
+      <div class="hero-actions"><a class="button" href="#request">Request a quote <span>↗</span></a><a class="phone" href="sms:+16197805998">Text 619-780-5998</a></div>
+    </div>
+    <div class="console panel">
+      <div class="console-top"><span>GTGA / MOBILE UNIT</span><span class="status">By appointment</span></div>
+      <div class="visual"><div class="orbit"></div><div class="logo"><img src="gearstogo-logo.png" alt="GearsToGoAuto"></div></div>
+      <div class="stats"><div><small>Coverage</small><strong>San Diego</strong></div><div><small>Arrival</small><strong>Your location</strong></div><div><small>Contact</small><strong>Text or email</strong></div></div>
+    </div>
+  </section>
+<section class="section panel" id="services"><div class="heading"><h2>Services</h2></div><div class="grid">
+<article class="card"><span class="num">01</span><h3>Maintenance</h3><p>Oil and filter changes, fluid checks and vehicle inspections.</p></article>
+<article class="card"><span class="num">02</span><h3>Brake repair</h3><p>Brake inspections and repairs for squealing, grinding or vibration.</p></article>
+<article class="card"><span class="num">03</span><h3>Diagnostics</h3><p>Help with warning lights, starting problems, cooling and A/C issues.</p></article>
+<article class="card"><span class="num">04</span><h3>Battery &amp; roadside</h3><p>Battery testing and replacement, jump starts and alternator checks.</p></article>
+</div></section>
+<section class="contact panel" id="request">
+<div class="contact-copy">
 <h2>Request a quote</h2>
 <p>Text or email works best. We’ll review your vehicle details, confirm what we can do on-site and arrange a time with you.</p>
-<a class="contact" href="sms:+16197805998">Text (619) 780-5998</a>
-<a class="contact" href="mailto:support@gearstogoauto.com">support@gearstogoauto.com</a>
+<a class="direct" href="sms:+16197805998">Text (619) 780-5998</a>
+<a class="direct" href="mailto:support@gearstogoauto.com">support@gearstogoauto.com</a>
 <p><small>A quote request doesn’t book an appointment or authorize repairs.</small></p>
 </div>
-<form id="request-form">
+<form class="form" id="request-form">
 <label>Vehicle<input required maxlength="90" name="vehicle" placeholder="Year, make and model"></label>
 <label>Service ZIP code<input required name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" title="Enter a five-digit ZIP code" placeholder="92113"></label>
 <label class="full">What do you need?<textarea name="notes" rows="3" required maxlength="600" placeholder="Describe the service or symptoms."></textarea></label>
-<div class="full actions"><button class="btn" type="submit" value="sms">Text request</button><button class="btn secondary" type="submit" value="email">Email request</button></div>
+<div class="full actions"><button class="button" type="submit" value="sms">Text request</button><button class="button secondary" type="submit" value="email">Email request</button></div>
 <small class="full">Your messaging or email app opens with a draft. Review it and press send.</small>
 </form>
 </section>
-</div>
-</main>
-<footer id="socials">
-<div class="wrap"><h2>Socials</h2>
+<footer class="footer" id="socials"><h2>Socials</h2>
 <nav class="social" id="reviews" aria-label="Socials">
 <a href="https://www.yelp.com/biz/gears-to-go-auto-san-diego">Yelp <span aria-hidden="true">↗</span></a>
 <a href="https://nextdoor.com/pages/gearstogoauto-san-diego-ca/">Nextdoor <span aria-hidden="true">↗</span></a>
 <a href="https://www.google.com/maps/place/GearsToGoAuto/@32.8244879,-117.10776,92392m/data=!3m1!1e3!4m8!3m7!1s0x22004d46dd2382c1:0xcdf74bd291cd9344!8m2!3d32.8244879!4d-117.10776!9m1!1b1!16s%2Fg%2F11xghzqftv">Google Reviews <span aria-hidden="true">↗</span></a>
-</nav></div>
+</nav>
 </footer>
+</main>
 <script>
 document.getElementById('request-form').addEventListener('submit', function(event) {
   event.preventDefault();
